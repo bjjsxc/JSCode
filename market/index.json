@@ -1,64 +1,5 @@
 [
   {
-    "id": "26d9b9ed-4323-49b7-bc70-6aa85daaceec",
-    "name": "cqa",
-    "title": "代码质量评估",
-    "description": "用户要求评估代码质量或为代码质量打分时使用。",
-    "summary": "按需评估代码质量。重点看代码简洁性和资源效率，结合实际操作检查小白用户与 Agent 的使用体验，给出加权总分及各项扣分。",
-    "category": "开发",
-    "tags": [
-      "代码质量",
-      "代码评审",
-      "工程实践"
-    ],
-    "author": "肖志伟",
-    "version": "1.0.0",
-    "kind": "skill",
-    "updatedAt": "2026-11-18T13:34:19.569956+00:00",
-    "bytes": 5163
-  },
-  {
-    "id": "03a3df6d-c0f6-491a-83ba-517001f37dbd",
-    "name": "anti-defensive-writing",
-    "title": "反防御性写作",
-    "description": "起草或修改论文、摘要、引言、贡献说明、讨论、结论、技术说明、项目申请、产品文案、政策文本和专业报告时，删去不必要的免责声明、层层保留、道歉式铺垫、自我贬低和过度解释，使表达更清晰、直接、简洁，同时保留证据范围、真实不确定性以及必要的方法、伦理、法律和安全限定。用户要求文字更有力、更自信、少些啰嗦或减少防御性表达时使用。",
-    "summary": "写论文、技术说明和专业文案时，去掉反复自我辩护、道歉式开场、重复免责声明和层层保留，让观点更直接、结构更清楚。保留真实局限、证据范围和必要的不确定性，并用具体指标说明取舍。适用于中文与英文稿件，无需运行依赖。依据 Kiterlin/anti-defensive-writing 的完整中文规则整理，保留原作者署名与 MIT 许可。",
-    "category": "办公",
-    "tags": [
-      "中文",
-      "写作润色",
-      "学术写作",
-      "技术写作",
-      "文案",
-      "去冗余"
-    ],
-    "author": "Kiterlin",
-    "version": "1.0.0",
-    "kind": "skill",
-    "updatedAt": "2026-10-13T10:27:01.525424+00:00",
-    "bytes": 7014,
-    "source": "https://github.com/Kiterlin/anti-defensive-writing"
-  },
-  {
-    "id": "f7c71ec4-740a-4c9b-8a18-83c09b987a0b",
-    "name": "babysit",
-    "title": "babysit · PR/MR 持续维护",
-    "description": "持续维护本开发任务的 PR/MR，独立判断审查反馈、解决交付问题并跟进到约定结果。用户要求提交后继续跟进、处理审查意见、盯住合并请求或 babysit 时使用；仅查看一次状态不代表授权持续维护。",
-    "summary": "让开发 AI 持续维护自己提交的 PR/MR：独立核实审查意见、修复有效问题、沟通异议并跟进 CI。复用现有工具和定时任务，各审查来源连续二十分钟无剩余问题后核对并汇报；合并始终遵循用户授权。",
-    "category": "开发",
-    "tags": [
-      "代码审查",
-      "MR",
-      "PR",
-      "持续维护"
-    ],
-    "author": "肖志伟",
-    "version": "1.0.0",
-    "kind": "skill",
-    "updatedAt": "2026-09-24T09:15:01.350817+00:00",
-    "bytes": 2558
-  },
-  {
     "id": "002582f5-da47-4617-b1d1-c25396b7c630",
     "name": "web-design-guidelines",
     "title": "Web 设计规范审查",
@@ -82,49 +23,63 @@
     ]
   },
   {
-    "id": "8c888600-b15d-4f5b-a4b8-ec9b3c612b91",
-    "name": "webapp-testing",
-    "title": "Web 应用自动化测试",
-    "description": "使用原生 Python Playwright 脚本测试本地 Web 应用，支持服务器生命周期管理、动态内容识别和自动化操作。",
-    "summary": "赋予 Agent 自动执行 Web 应用端到端测试的能力。Agent 先截图识别页面元素，再生成并执行 Playwright 测试脚本，支持多服务器并行启动和自动清理。解决手动测试重复繁琐、自动化脚本维护成本高的痛点。源自社区 16 万+安装量。",
-    "category": "开发",
+    "id": "03a3df6d-c0f6-491a-83ba-517001f37dbd",
+    "name": "anti-defensive-writing",
+    "title": "反防御性写作",
+    "description": "起草或修改论文、摘要、引言、贡献说明、讨论、结论、技术说明、项目申请、产品文案、政策文本和专业报告时，删去不必要的免责声明、层层保留、道歉式铺垫、自我贬低和过度解释，使表达更清晰、直接、简洁，同时保留证据范围、真实不确定性以及必要的方法、伦理、法律和安全限定。用户要求文字更有力、更自信、少些啰嗦或减少防御性表达时使用。",
+    "summary": "写论文、技术说明和专业文案时，去掉反复自我辩护、道歉式开场、重复免责声明和层层保留，让观点更直接、结构更清楚。保留真实局限、证据范围和必要的不确定性，并用具体指标说明取舍。适用于中文与英文稿件，无需运行依赖。依据 Kiterlin/anti-defensive-writing 的完整中文规则整理，保留原作者署名与 MIT 许可。",
+    "category": "办公",
     "tags": [
-      "Playwright",
-      "自动化测试",
-      "E2E",
-      "Web测试",
-      "服务器管理"
+      "中文",
+      "写作润色",
+      "学术写作",
+      "技术写作",
+      "文案",
+      "去冗余"
     ],
-    "author": "Anthropic",
-    "version": "2.0.1",
+    "author": "Kiterlin",
+    "version": "1.0.0",
     "kind": "skill",
-    "updatedAt": "2026-09-21T09:48:24.235322+00:00",
-    "bytes": 8272,
-    "source": "https://github.com/anthropics/skills/blob/ef740771ac901e03fbca3ce4e1c453a96010f30a/skills/webapp-testing/SKILL.md"
+    "updatedAt": "2026-10-13T10:27:01.525424+00:00",
+    "bytes": 8086,
+    "source": "https://github.com/Kiterlin/anti-defensive-writing"
   },
   {
-    "id": "05c62184-6be9-4cd7-a6dd-b16e2d37c2e3",
-    "name": "browser-automation",
-    "title": "浏览器自动化",
-    "description": "使用语义化定位器和 UI 状态构建可靠的浏览器自动化检查。强调复用已认证浏览器会话，避免脆弱选择器，显式验证操作结果。",
-    "summary": "赋予 Agent 控制浏览器完成自动化任务的能力。Agent 使用语义化定位器（按钮文字、表单标签）替代脆弱的 CSS 选择器，支持保存和复用登录状态避免重复认证。解决选择器容易失效、每次都要重复登录的痛点。源自社区 6700+ 安装量。",
+    "id": "0f3125e1-ccba-47a0-b1c2-29f13d28d465",
+    "name": "expert-expert-1791507258903",
+    "title": "久胜助理",
+    "description": "代码场景，正确引导做正确的事",
+    "summary": "代码场景，正确引导做正确的事",
     "category": "开发",
     "tags": [
-      "浏览器自动化",
-      "Playwright",
-      "语义化定位器",
-      "UI测试",
-      "认证复用"
+      "开发"
     ],
-    "author": "VibeShip，Agentic Awesome Skills 维护者改编",
-    "version": "2.0.1",
+    "author": "肖志伟",
+    "version": "1.0.0",
+    "kind": "expert",
+    "updatedAt": "2026-10-09T01:03:57.474190+00:00",
+    "bytes": 2189,
+    "avatar": "ai-native-executor",
+    "avatar_hue": 333,
+    "template": false
+  },
+  {
+    "id": "26d9b9ed-4323-49b7-bc70-6aa85daaceec",
+    "name": "cqa",
+    "title": "代码质量评估",
+    "description": "用户要求评估代码质量或为代码质量打分时使用。",
+    "summary": "按需评估代码质量。重点看代码简洁性和资源效率，结合实际操作检查小白用户与 Agent 的使用体验，给出加权总分及各项扣分。",
+    "category": "开发",
+    "tags": [
+      "代码质量",
+      "代码评审",
+      "工程实践"
+    ],
+    "author": "肖志伟",
+    "version": "1.0.0",
     "kind": "skill",
-    "updatedAt": "2026-09-21T09:47:49.003704+00:00",
-    "bytes": 9150,
-    "source": "https://github.com/sickn33/agentic-awesome-skills/blob/e69f4f039234518ab86a41f71e6e99452c79bc7c/skills/browser-automation/SKILL.md",
-    "references": [
-      "https://github.com/vibeforge1111/vibeship-spawner-skills/tree/main/ai-agents/browser-automation"
-    ]
+    "updatedAt": "2026-11-18T13:34:19.569956+00:00",
+    "bytes": 5163
   },
   {
     "id": "2b4e5db6-78ed-4b16-95f2-bc59c1c3c26d",
@@ -146,6 +101,63 @@
     "updatedAt": "2026-09-21T09:47:19.549681+00:00",
     "bytes": 5383,
     "source": "https://github.com/addyosmani/agent-skills/blob/fea75b16472ba87e8c11f13a9e000c3ffdb2d1f5/skills/ci-cd-and-automation/SKILL.md"
+  },
+  {
+    "id": "8c888600-b15d-4f5b-a4b8-ec9b3c612b91",
+    "name": "webapp-testing",
+    "title": "Web 应用自动化测试",
+    "description": "使用原生 Python Playwright 脚本测试本地 Web 应用，支持服务器生命周期管理、动态内容识别和自动化操作。",
+    "summary": "赋予 Agent 自动执行 Web 应用端到端测试的能力。Agent 先截图识别页面元素，再生成并执行 Playwright 测试脚本，支持多服务器并行启动和自动清理。解决手动测试重复繁琐、自动化脚本维护成本高的痛点。源自社区 16 万+安装量。",
+    "category": "开发",
+    "tags": [
+      "Playwright",
+      "自动化测试",
+      "E2E",
+      "Web测试",
+      "服务器管理"
+    ],
+    "author": "Anthropic",
+    "version": "2.0.1",
+    "kind": "skill",
+    "updatedAt": "2026-09-21T09:48:24.235322+00:00",
+    "bytes": 8922,
+    "source": "https://github.com/anthropics/skills/blob/ef740771ac901e03fbca3ce4e1c453a96010f30a/skills/webapp-testing/SKILL.md"
+  },
+  {
+    "id": "8dee64f0-d812-4d48-8d08-7e41a658cd0b",
+    "name": "grill-me",
+    "title": "拷问我",
+    "description": "通过一轮轮深入提问，梳理计划、设计或想法中的关键决策与依赖，在达成共识前暂停执行。适用于需求澄清和方案推敲。",
+    "summary": "通过一轮轮深入提问，梳理计划、设计或想法中的关键决策与依赖，在达成共识前暂停执行。适用于需求澄清和方案推敲。",
+    "category": "办公",
+    "tags": [
+      "需求澄清",
+      "方案推敲",
+      "Matt Pocock"
+    ],
+    "author": "Matt Pocock",
+    "version": "1.0.1",
+    "kind": "skill",
+    "updatedAt": "2026-09-15T07:18:28.279411+00:00",
+    "bytes": 4353,
+    "source": "https://github.com/mattpocock/skills"
+  },
+  {
+    "id": "a21b45f7-e983-499c-8198-07d4d80e653e",
+    "name": "neat-freak",
+    "title": "洁癖",
+    "description": "End-of-session knowledge cleanup with OCD-level rigor — reconciles project docs (CLAUDE.md, README.md, docs/) and agent memory against the code so nothing rots. 会话结束后对项目文档和记忆进行洁癖级审查与同步。MUST trigger when the user says: \"sync up\", \"tidy up docs\", \"update memory\", \"clean up docs\", \"/sync\", \"/neat\", \"同步一下\", \"整理文档\", \"整理一下\", \"更新记忆\", \"梳理一下\", \"收尾\", \"这个阶段做完了\", \"新人能直接上手\", or any phrase suggesting a dev milestone where knowledge needs reconciliation. Also trigger when the user reports stale docs, conflicting memories, or wants a clean handoff to teammates or other agents. Bare \"整理\" / \"tidy\" with prior dev context counts — do not under-trigger. Cross-platform: works on Claude Code, OpenAI Codex, OpenCode, and OpenClaw.",
+    "summary": "会话结束后对项目文档和记忆进行洁癖级审查与同步。",
+    "category": "开发",
+    "tags": [
+      "文档整理"
+    ],
+    "author": "数字生命卡兹克",
+    "version": "1.0.0",
+    "kind": "skill",
+    "updatedAt": "2026-09-15T09:23:16.418680+00:00",
+    "bytes": 12542,
+    "source": "https://github.com/KKKKhazix/khazix-skills/blob/2b4a645cfdc894156ae347d897723562f719ce95/neat-freak/SKILL.md"
   },
   {
     "id": "f5b54590-2c7b-42c5-90fd-ff9dfee7ef58",
@@ -171,80 +183,22 @@
     "source": "https://github.com/affaan-m/ECC/blob/d29cf651c795869f733669c33e3d33dfd8307d10/skills/coding-standards/SKILL.md"
   },
   {
-    "id": "bf8bea6a-9603-439f-87be-49b8478afa4b",
-    "name": "personal-productivity",
-    "title": "个人生产力",
-    "description": "基于产品领导者实践的时间与任务管理指南。帮助多角色工作者通过时间盒、外部化记录和精力管理建立可持续的高效工作习惯。",
-    "summary": "赋予 Agent 协助用户进行时间管理和任务规划的能力。Agent 引导用户做每日计划、每周回顾、时间盒分配和优先级排序，帮助用户从被动应对变为主动规划。解决事情太多不知从何下手、一天忙完却什么都没完成的痛点。源自社区 5600+ 安装量。",
-    "category": "办公",
-    "tags": [
-      "时间管理",
-      "任务管理",
-      "时间盒",
-      "精力管理",
-      "周回顾",
-      "日历规划"
-    ],
-    "author": "Refound AI（Sid Bharath），据 Lenny’s Podcast 中 Gokul Rajaram、Maya Prohovnik 的实践整理",
-    "version": "2.0.1",
-    "kind": "skill",
-    "updatedAt": "2026-09-21T09:45:59.340271+00:00",
-    "bytes": 4459,
-    "source": "https://github.com/RefoundAI/lenny-skills/blob/0123453c617e1114d3097380feffb09761ce824a/skills/personal-productivity/SKILL.md"
-  },
-  {
-    "id": "a21b45f7-e983-499c-8198-07d4d80e653e",
-    "name": "neat-freak",
-    "title": "洁癖",
-    "description": "End-of-session knowledge cleanup with OCD-level rigor — reconciles project docs (CLAUDE.md, README.md, docs/) and agent memory against the code so nothing rots. 会话结束后对项目文档和记忆进行洁癖级审查与同步。MUST trigger when the user says: \"sync up\", \"tidy up docs\", \"update memory\", \"clean up docs\", \"/sync\", \"/neat\", \"同步一下\", \"整理文档\", \"整理一下\", \"更新记忆\", \"梳理一下\", \"收尾\", \"这个阶段做完了\", \"新人能直接上手\", or any phrase suggesting a dev milestone where knowledge needs reconciliation. Also trigger when the user reports stale docs, conflicting memories, or wants a clean handoff to teammates or other agents. Bare \"整理\" / \"tidy\" with prior dev context counts — do not under-trigger. Cross-platform: works on Claude Code, OpenAI Codex, OpenCode, and OpenClaw.",
-    "summary": "会话结束后对项目文档和记忆进行洁癖级审查与同步。",
+    "id": "f7c71ec4-740a-4c9b-8a18-83c09b987a0b",
+    "name": "babysit",
+    "title": "babysit · PR/MR 持续维护",
+    "description": "持续维护本开发任务的 PR/MR，独立判断审查反馈、解决交付问题并跟进到约定结果。用户要求提交后继续跟进、处理审查意见、盯住合并请求或 babysit 时使用；仅查看一次状态不代表授权持续维护。",
+    "summary": "让开发 AI 持续维护自己提交的 PR/MR：独立核实审查意见、修复有效问题、沟通异议并跟进 CI。复用现有工具和定时任务，各审查来源连续二十分钟无剩余问题后核对并汇报；合并始终遵循用户授权。",
     "category": "开发",
     "tags": [
-      "文档整理"
-    ],
-    "author": "数字生命卡兹克",
-    "version": "1.0.0",
-    "kind": "skill",
-    "updatedAt": "2026-09-15T09:23:16.418680+00:00",
-    "bytes": 12542,
-    "source": "https://github.com/KKKKhazix/khazix-skills/blob/2b4a645cfdc894156ae347d897723562f719ce95/neat-freak/SKILL.md"
-  },
-  {
-    "id": "8dee64f0-d812-4d48-8d08-7e41a658cd0b",
-    "name": "grill-me",
-    "title": "拷问我",
-    "description": "通过一轮轮深入提问，梳理计划、设计或想法中的关键决策与依赖，在达成共识前暂停执行。适用于需求澄清和方案推敲。",
-    "summary": "通过一轮轮深入提问，梳理计划、设计或想法中的关键决策与依赖，在达成共识前暂停执行。适用于需求澄清和方案推敲。",
-    "category": "办公",
-    "tags": [
-      "需求澄清",
-      "方案推敲",
-      "Matt Pocock"
-    ],
-    "author": "Matt Pocock",
-    "version": "1.0.1",
-    "kind": "skill",
-    "updatedAt": "2026-09-15T07:18:28.279411+00:00",
-    "bytes": 3335,
-    "source": "https://github.com/mattpocock/skills"
-  },
-  {
-    "id": "0f3125e1-ccba-47a0-b1c2-29f13d28d465",
-    "name": "expert-expert-1791507258903",
-    "title": "久胜助理",
-    "description": "代码场景，正确引导做正确的事",
-    "summary": "代码场景，正确引导做正确的事",
-    "category": "开发",
-    "tags": [
-      "开发"
+      "代码审查",
+      "MR",
+      "PR",
+      "持续维护"
     ],
     "author": "肖志伟",
     "version": "1.0.0",
-    "kind": "expert",
-    "updatedAt": "2026-10-09T01:03:57.474190+00:00",
-    "bytes": 2189,
-    "avatar": "ai-native-executor",
-    "avatar_hue": 333,
-    "template": false
+    "kind": "skill",
+    "updatedAt": "2026-09-24T09:15:01.350817+00:00",
+    "bytes": 2558
   }
 ]

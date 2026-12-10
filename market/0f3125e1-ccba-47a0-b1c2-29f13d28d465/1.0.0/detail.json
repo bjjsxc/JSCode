@@ -26,6 +26,13 @@
   "sha256": "3bc95947ae167f91f989c0c906f1d5691c4ff412cc6dc3640494968436624d5e",
   "changelog": "个人经验分享，适用于gpt",
   "compatibility": "",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "changelog": "个人经验分享，适用于gpt",
+      "published_at": "2026-10-09T01:03:57.474190+00:00"
+    }
+  ],
   "expert": {
     "schema_version": 2,
     "name": "expert-expert-1791507258903",
@@ -39,12 +46,5 @@
     "bindings": [],
     "requirements": [],
     "template": false
-  },
-  "versions": [
-    {
-      "version": "1.0.0",
-      "changelog": "个人经验分享，适用于gpt",
-      "published_at": "2026-10-09T01:03:57.474190+00:00"
-    }
-  ]
+  }
 }
