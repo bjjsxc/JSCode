@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://jscode.bjjsxc.com.cn/"><strong>官网免费下载</strong></a> ·
-  <a href="https://jscode.bjjsxc.com.cn/help/">在线用户手册</a> ·
+  <a href="https://jscode.bjjsxc.com.cn/?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=public_beta_202612&amp;utm_content=p027"><strong>官网免费下载</strong></a> ·
+  <a href="https://jscode.bjjsxc.com.cn/help/?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=public_beta_202612&amp;utm_content=p027">在线用户手册</a> ·
   <a href="#九项核心体验">九项核心体验</a> ·
   <a href="#手机随身接续">手机随身接续</a> ·
   <a href="#支持平台与公测入口">支持平台</a> ·
@@ -128,7 +128,7 @@ AI 能帮你同时处理越来越多的任务，管理这些任务却开始占�
 
 - **桌面端**：Windows 10/11（x64）、macOS 13+ Apple Silicon（暂不支持 Intel Mac）、Ubuntu 24.04 LTS（x64）
 - **移动端**：手机浏览器扫码直连本机工作台（PWA）
-- **官网免费下载**：<https://jscode.bjjsxc.com.cn/>（提供各平台安装包、更新日志与 SHA-256 校验）
+- **官网免费下载**：[https://jscode.bjjsxc.com.cn/](https://jscode.bjjsxc.com.cn/?utm_source=github&utm_medium=repo&utm_campaign=public_beta_202612&utm_content=p027)（提供各平台安装包、更新日志与 SHA-256 校验）
 - **完整用户手册**：[41 篇在线使用指南](https://jscode.bjjsxc.com.cn/help/) · [安装指南](https://jscode.bjjsxc.com.cn/help/?article=getting-started-2) · [使用说明](https://jscode.bjjsxc.com.cn/help/account-2.html) · [隐私政策](https://jscode.bjjsxc.com.cn/privacy/)
 - **问题与建议反馈**：[GitHub Issues](https://github.com/bjjsxc/JSCode/issues)
 
@@ -138,7 +138,7 @@ AI 能帮你同时处理越来越多的任务，管理这些任务却开始占�
 
 <p align="center">
   <img src="docs/assets/qrcode-public-beta-group.png" alt="久胜 Code 公测反馈群二维码" width="220" /><br/>
-  <sub>微信 / 企业微信扫码加入「久胜 Code 公测反馈群」（二维码定期更新维护；如失效可前往<a href="https://jscode.bjjsxc.com.cn/">官网页底</a>或通过 Issue 获取最新入口）</sub>
+  <sub>微信 / 企业微信扫码加入「久胜 Code 公测反馈群」（二维码定期更新维护；如失效可前往<a href="https://jscode.bjjsxc.com.cn/?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=public_beta_202612&amp;utm_content=p027">官网页底</a>或通过 Issue 获取最新入口）</sub>
 </p>
 
 ---
